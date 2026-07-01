@@ -1,0 +1,40 @@
+{
+  "name": "vue_admin_server",
+  "version": "1.0.0",
+  "description": "vue_admin_server",
+  "main": "server/api.js",
+  "author": "cynic",
+  "license": "MIT",
+  "scripts": {
+    "start": "nodemon",
+    "tsc": "tsc"
+  },
+  "devDependencies": {
+    "@types/body-parser": "^1.19.5",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/express-jwt": "^7.4.4",
+    "@types/jsonwebtoken": "^9.0.9",
+    "@types/lodash": "^4.17.13",
+    "@types/multiparty": "^4.2.1",
+    "@types/node": "^22.10.1",
+    "@types/nodemailer": "^6.4.17",
+    "nodemon": "^3.0.1",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "express-jwt": "^8.5.1",
+    "http": "^0.0.1-security",
+    "https": "^1.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "knex": "^3.1.0",
+    "lodash": "^4.17.21",
+    "multiparty": "^4.2.3",
+    "nodemailer": "^6.9.8",
+    "sqlite3": "^5.1.7"
+  }
+}
